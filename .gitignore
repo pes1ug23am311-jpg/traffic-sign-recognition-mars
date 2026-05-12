@@ -1,0 +1,6 @@
+gtsrb_data/
+*.zip
+.cache/
+venv/
+__pycache__/
+*.pyc

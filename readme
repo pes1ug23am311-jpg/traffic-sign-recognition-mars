@@ -1,0 +1,37 @@
+# Traffic Sign Detection System
+Built by: Someshvar and Srisht
+
+## What this does
+Detects and classifies traffic signs from images using a CNN trained on the GTSRB dataset (97.3% accuracy).
+
+## Setup Instructions
+
+### Step 1 - Install Python
+Make sure you have Python 3.11 installed.
+
+### Step 2 - Install required libraries
+Open terminal/command prompt in this folder and run:
+pip install opencv-python numpy torch torchvision pillow
+
+### Step 3 - Run the program
+python traffic_sign_detector.py
+
+### Step 4 - Using the program
+- Enter 1 to test on an image file
+- Enter 2 to use webcam live
+- For image mode, enter the full path to your image
+  Example: C:\Users\YourName\Downloads\stop_sign.png
+
+## Files included
+- traffic_sign_detector.py → Main program
+- train_model.py → Used to train the neural network (already done)
+- traffic_sign_model.pth → Trained model weights (DO NOT DELETE)
+
+## Signs it can detect (43 classes)
+Speed limits, Stop, Yield, Roundabout, No entry, Turn signs,
+Pedestrian crossing, Road work, and many more German traffic signs.
+
+## Notes
+- Works best with clean images of single signs
+- Supports red, blue and yellow signs
+- Real world photos also work!
